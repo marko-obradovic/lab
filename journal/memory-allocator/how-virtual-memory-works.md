@@ -15,6 +15,7 @@ $$
 | ----------- | ------------ | ---------- | ------ |
 | 0x004B0200  |              |            |        |
 | 0x004B0204  |              |            |        |
+> [!important] Finish this
 
 Operating Systems keep page tables stored in physical RAM within Kernel space - keeps them out of user space so user processes cannot directly tamper with address translations.
 
@@ -92,7 +93,10 @@ The size of a typical TLB ranges between 32 and 1024 entries
 
 Since it's much smaller than page tables, it only keeps virtual or physical address translations that are most likely to be done again in the near future.
 
-Two types of TLB's:
+- **Page table:** Contains the mappings between virtual pages and physical frames. It lives in RAM
+- **TLB:** Stores recently or frequently used virtual-to-physical address translations. It lives inside the CPU (part of the MMU)
+
+**Types of TLB's**
 - Instruction TLB:
 	Translates virtual addresses -> physical addresses for CPU instructions
 - Data TLB:
@@ -101,3 +105,14 @@ Two types of TLB's:
 
 Modern systems typically implement both components, allowing them to work together, and reap the benefits of both types.
 > [!question] What are the benefits of both?
+
+Although TLB Entries keep copies of page table entries, they're not exactly the same.
+...[continue this]
+
+What happens when the CPU needs a translation?
+1. For context: **The OS would have established the application's virtual address space up to this point.** It set up the page tables that define how the application's virtual addresses map to physical memory. 
+2. **CPU executes an instruction that accesses a virtual address.** The address comes from the application's memory-access instruction (or is calculated by the CPU)
+3. MMU checks the TLB for the corresponding virtual page.
+4. **TLB hit:** Translation is found. No page table lookup is necessary.
+5. **TLB miss:** Translation isn't found. The MMU performs a page table walk in RAM to retrieve the relevant entry.
+6. The retrieved translation can then be cached in the TLB.

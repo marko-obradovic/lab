@@ -47,6 +47,9 @@ I understand the high level overview of the problems that we've had with physica
 **2026-11-26**
 Just needed to refine a few things on Virtual Memory - check git history to see how that's evolved, but I'm confident in explaining what virtual memory is, why it's used, and how pages work (high level) - I was really confused about whether each application had a fixed amount of pages, or if it grows / shrinks dynamically, and whether it was based on RAM size or not - but it's dynamic. It's not based on RAM size - the amount of pages will grow, and if the app gets an extra page that can't map to any more RAM, it'll just swap some other page out that hasn't been used to use hard drive or SSD storage, and the new page can start to use RAM.
 
+**2026-11-29**
+There's so much to this - I keep going down rabbit holes, but I need to focus on the task - I'm collecting some links and a list of things I could do as projects based on what I've been finding, but the ultimate goal of this is to build a memory allocator, memory manager, and a garbage collector. Just going to continue through the [Page Tables and MMU](https://www.youtube.com/watch?v=B6tJxvYBNrU) video on YT, tidy up my notes, and then step back and see what's missing. Right now I'm focused in on very specific things, and I'm not sure if I have enough to start building a memory allocator, so I'll ask myself the same question when I tidy notes and take a look at them.
+
 ### 05 — Testing and Evaluation
 - Unit tests
 - Edge cases

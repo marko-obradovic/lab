@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=B6tJxvYBNrU 7:18 writing in [[how-virtual-memory-works]]
+https://www.youtube.com/watch?v=B6tJxvYBNrU 7:22 writing in [[how-virtual-memory-works]]

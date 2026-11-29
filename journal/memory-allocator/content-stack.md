@@ -1,0 +1,2 @@
+- [ ] [Memory Management Playlist](https://www.youtube.com/playlist?list=PL38NNHQLqJqZoDp4CrAueD1aBin7OebEL)
+- [ ] [How Cache Works Playlist](https://www.youtube.com/playlist?list=PL38NNHQLqJqYnNrTenxBvGJSPCkV9EOWk)
