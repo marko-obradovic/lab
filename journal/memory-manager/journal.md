@@ -50,6 +50,9 @@ Just needed to refine a few things on Virtual Memory - check git history to see 
 **2026-11-29**
 There's so much to this - I keep going down rabbit holes, but I need to focus on the task - I'm collecting some links and a list of things I could do as projects based on what I've been finding, but the ultimate goal of this is to build a memory allocator, memory manager, and a garbage collector. Just going to continue through the [Page Tables and MMU](https://www.youtube.com/watch?v=B6tJxvYBNrU) video on YT, tidy up my notes, and then step back and see what's missing. Right now I'm focused in on very specific things, and I'm not sure if I have enough to start building a memory allocator, so I'll ask myself the same question when I tidy notes and take a look at them.
 
+**2026-11-30**
+I'm really struggling to see how this all works - I'm working with too much abstracted information and I can probably keep bashing my head against the wall and hand-wave all the logic to explain what my memory management tool is doing, but it might be easier to just see it. I need to build at least a small version of a computer if I'm going to properly understand it. Maybe this is going about it the long way around, but I'm not building a memory allocator, manager, and garbage collector so I can just have one as soon as possible, the goal is to get a really good understanding of what's happening in the background. I can take my time with this, there's no rush, and I GENUINELY am interested in what the hardware is doing. It will definitely help me with this project so for now, I'm shifting focus towards a Logisim project. Not sure what the scope is yet so I'll do some research and come back to explain it, all I know so far is that I wanna build a RAM and a CPU to get the basics down.
+
 ### 05 — Testing and Evaluation
 - Unit tests
 - Edge cases

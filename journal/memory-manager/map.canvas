@@ -44,17 +44,6 @@
 			"height":105
 		},
 		{
-			"id":"2ad68397d80d96ba",
-			"type":"text",
-			"text":"**CPU**",
-			"styleAttributes":{},
-			"x":460,
-			"y":-300,
-			"width":80,
-			"height":60,
-			"color":"2"
-		},
-		{
 			"id":"50535c71fbbe9ba8",
 			"type":"text",
 			"text":"The CPU stores a ",
@@ -74,16 +63,6 @@
 			"width":116,
 			"height":60,
 			"color":"6"
-		},
-		{
-			"id":"37d9f4911c7d3c6b",
-			"type":"text",
-			"text":"CPU reaches into RAM, grabs a piece of data from a specific address, brings it into its own tiny internal workspace (registers/cache) to do a calculation, and sends the result back to RAM.",
-			"styleAttributes":{},
-			"x":-113,
-			"y":-329,
-			"width":406,
-			"height":118
 		},
 		{
 			"id":"43be9f043c643f28",
@@ -117,6 +96,27 @@
 			"height":60
 		},
 		{
+			"id":"2ad68397d80d96ba",
+			"type":"text",
+			"text":"**CPU**",
+			"styleAttributes":{},
+			"x":460,
+			"y":-300,
+			"width":80,
+			"height":60,
+			"color":"2"
+		},
+		{
+			"id":"37d9f4911c7d3c6b",
+			"type":"text",
+			"text":"CPU reaches into RAM, grabs a piece of data from a specific address, brings it into its own tiny internal workspace (registers/cache) to do a calculation, and sends the result back to RAM.",
+			"styleAttributes":{},
+			"x":-113,
+			"y":-329,
+			"width":406,
+			"height":118
+		},
+		{
 			"id":"0d0b91d6cdedeccc",
 			"type":"text",
 			"text":"This is what we're managing.",
@@ -124,6 +124,36 @@
 			"x":3200,
 			"y":-640,
 			"width":264,
+			"height":60
+		},
+		{
+			"id":"0db018d0e7304fe6",
+			"type":"text",
+			"text":"Page Table",
+			"styleAttributes":{},
+			"x":-2280,
+			"y":-760,
+			"width":129,
+			"height":60
+		},
+		{
+			"id":"f43dff8f7f134f35",
+			"type":"text",
+			"text":"Page Table Entry",
+			"styleAttributes":{},
+			"x":-2151,
+			"y":-620,
+			"width":172,
+			"height":60
+		},
+		{
+			"id":"9cd90c7ce0be89c0",
+			"type":"text",
+			"text":"Page -> Frame mapping",
+			"styleAttributes":{},
+			"x":-1940,
+			"y":-469,
+			"width":224,
 			"height":60
 		}
 	],
@@ -238,6 +268,24 @@
 			"fromNode":"28252d51a4970bfd",
 			"fromSide":"right",
 			"toNode":"0d0b91d6cdedeccc",
+			"toSide":"left"
+		},
+		{
+			"id":"eed33e71dc61133a",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"0db018d0e7304fe6",
+			"fromSide":"bottom",
+			"toNode":"f43dff8f7f134f35",
+			"toSide":"left"
+		},
+		{
+			"id":"972b02341bf2c9cb",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"f43dff8f7f134f35",
+			"fromSide":"bottom",
+			"toNode":"9cd90c7ce0be89c0",
 			"toSide":"left"
 		}
 	],
