@@ -106,12 +106,37 @@ Since it's much smaller than page tables, it only keeps virtual or physical addr
 Modern systems typically implement both components, allowing them to work together, and reap the benefits of both types.
 > [!question] What are the benefits of both?
 
-Although TLB Entries keep copies of page table entries, they're not exactly the same.
-...[continue this]
+TLB entries are similar to page table entries, but not exactly the same.
+They do include the:
+- Page number
+- Frame number
+- Protection bits
+- Status bits
 
-What happens when the CPU needs a translation?
-1. For context: **The OS would have established the application's virtual address space up to this point.** It set up the page tables that define how the application's virtual addresses map to physical memory. 
-2. **CPU executes an instruction that accesses a virtual address.** The address comes from the application's memory-access instruction (or is calculated by the CPU)
+But TLB entries also includes the **Address Space Identifier (ASID)** field.
+
+This field links each TLB entry to a specific process ID that's currently running on the OS
+
+Benefits:
+- Protects process data from being accessed by other processes
+- Allows the TLB to store page table entries from multiple processes simultaneously
+
+Without this field, the TLB would have to be flushed and repopulated every time a context switch occurs, negating most of the benefits of having a TLB in the first place.
+
+When an instruction requires memory access, the CPU needs a translation.
+> **Context:** The OS would have established the application's virtual address space up to this point. It set up the page tables that define how the application's virtual addresses map to physical memory. (This says tables, plural because generally, an OS will use **multi-level page tables**, right now the video I'm following only talks about **single-level (flat) page table** for simplicity)
+
+> [!todo] Watch the next video on this to understand it properly: [MultiLevel Page Tables](https://www.youtube.com/watch?v=zNPVmTGt7Ds&list=PL38NNHQLqJqZoDp4CrAueD1aBin7OebEL&index=5)
+
+What would happen next is: 
+1. **CPU executes an instruction that accesses a virtual address.** The address comes from the application's memory-access instruction (or is calculated by the CPU) - basically, the processor forwards the memory address to the MMU.
+2. The MMU splits the address into two parts:
+	- **Virtual Page number:** Sequential number of the page in virtual memory. Represented by the most significant bits of the address
+	- **Page Offset:** location of a single byte of memory within the page, and is represented by the least significant bits of the address.
+> [!important] [[least-and-most-significant-bits|Least and Most Significant Bits explained]] 
+
+> [!question] I don't understand this process - how does it work?
+
 3. MMU checks the TLB for the corresponding virtual page.
 4. **TLB hit:** Translation is found. No page table lookup is necessary.
 5. **TLB miss:** Translation isn't found. The MMU performs a page table walk in RAM to retrieve the relevant entry.
