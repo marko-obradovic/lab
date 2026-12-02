@@ -11,7 +11,7 @@ I'm just following this [Logisim Playlist](https://www.youtube.com/playlist?list
 
 **2026-12-02**
 Ok I scoped this out. What it looks like would be beneficial for me to do is:
-1. Understand how circuits work at a very basic level, and build some basic gates just to see what they're made up of. This is just out of curiosity. I'll use [Falstad](https://www.falstad.com/circuit/) to test out some circuits - this shouldn't take me too long.
+1. Understand how circuits work at a very basic level, and build some basic gates just to see what they're made up of. This is just out of curiosity. I'll use [Falstad](https://www.falstad.com/circuit/circuitjs.html) to test out some circuits - this shouldn't take me too long.
 2. Instead of using an educational tool like Logisim, it may be worth immediately moving to Verilog, an industry standard way of getting digital logic onto actual hardware. It sounds like a better investment than learning a tool that I can only use to visualise, rather than actually build something with. I do appreciate it will be harder at the start, but I'm happy to spend as much time as I need learning it.
 3. Once I build this mini computer, I'll get back onto the memory manager.
 

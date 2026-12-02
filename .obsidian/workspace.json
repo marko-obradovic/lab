@@ -192,13 +192,15 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "c9fa6c2af8015285",
+  "active": "b391e489c3ebe53a",
   "lastOpenFiles": [
+    "computer-simulation/journal.md",
+    "logic-gates/journal.md",
+    "logic-gates/last-thing-done.md",
+    "README.md",
     "journal/logic-gates/circuits/circuitjs-20261202-072423.txt",
     "journal/logic-gates/circuits/Unconfirmed 671495.crdownload",
     "logic-gates/circuits",
-    "computer-simulation/journal.md",
-    "logic-gates/journal.md",
     "memory-manager/journal.md",
     "logic-gates",
     "computer-simulation",
@@ -214,7 +216,6 @@
     "memory-manager/virtual-memory-overview.md",
     "memory-manager/notes.md",
     "memory-manager/page-content.md",
-    "README.md",
     "memory-manager/issues-with-directly-accessing-memory.md",
     "journal/memory-allocator/issues-with-directly-accessing-memory.md~",
     "memory-manager/images/Pasted image 20261122123131.png",
