@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/journal.md",
+                "file": "logic-gates/last-thing-done.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "journal"
+              "title": "last-thing-done"
             }
           }
         ]
@@ -194,8 +194,8 @@
   },
   "active": "b391e489c3ebe53a",
   "lastOpenFiles": [
-    "computer-simulation/journal.md",
     "logic-gates/journal.md",
+    "computer-simulation/journal.md",
     "logic-gates/last-thing-done.md",
     "README.md",
     "journal/logic-gates/circuits/circuitjs-20261202-072423.txt",
