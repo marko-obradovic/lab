@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/how-transistors-work.md",
+                "file": "logic-gates/last-thing-done.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "how-transistors-work"
+              "title": "last-thing-done"
             }
           }
         ]
@@ -194,8 +194,9 @@
   },
   "active": "b391e489c3ebe53a",
   "lastOpenFiles": [
-    "logic-gates/last-thing-done.md",
     "logic-gates/how-transistors-work.md",
+    "logic-gates/batteries.md",
+    "logic-gates/last-thing-done.md",
     "logic-gates/journal.md",
     "logic-gates/todo.md",
     "computer-simulation/journal.md",

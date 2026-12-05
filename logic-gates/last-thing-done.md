@@ -1,1 +1,1 @@
-finished watching https://www.youtube.com/watch?v=J4oO7PT_nzQ - go back over it one more time and make more notes. Just taking a look at PNP vs NPN transistors
+Watching https://www.youtube.com/watch?v=J4oO7PT_nzQ - 4:10 - need to understand the calulations he mentions, and solidify understanding in the ChatGPT correction under my explanation in how-transistors-work
