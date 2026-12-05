@@ -1,1 +1,1 @@
-Watching: https://www.youtube.com/watch?v=J4oO7PT_nzQ 2:40
+finished watching https://www.youtube.com/watch?v=J4oO7PT_nzQ - go back over it one more time and make more notes. Just taking a look at PNP vs NPN transistors

@@ -2,7 +2,9 @@
 **Reference:** [Transistors Explained - How transistors work](https://www.youtube.com/watch?v=J4oO7PT_nzQ)
 
 There's two types of transistors:
-- Bipolar Junction Transistors
+- Bipolar Junction Transistors:
+	- NPN
+	- PNP
 - Field Effect (this is covered in another video)
 > [!todo] Write about the Field Effect transistor
 
@@ -38,3 +40,8 @@ We know we can:
 Problem is, we need to manually hit that switch. A transistor is literally just a switch, but controlled by electricity.
 
 By default, it will block electricity from flowing, but if we hook the base of the transistor to a battery, electricity will start flowing again.
+
+# How transistors work internally
+> [!note] NPN vs PNP - need to look at the chemistry in them, and also what the difference is
+
+> [!note] Also worth adding notes on the amplification process / deamplification as well - making the signal weaker I mean.
