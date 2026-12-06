@@ -39,6 +39,7 @@ We know we can:
 
 Problem is, we need to manually hit that switch. A transistor is literally just a switch, but controlled by electricity.
 
+For NPN transistors:
 By default, it will block electricity from flowing, but if we hook the base of the transistor to a battery, electricity will start flowing again.
 > **Note:** We need to apply at least 0.6V to the base pin for the transistor to turn on. At 0.6V, an LED connected will be on but dim, and the higher the Voltage, the brighter up to 0.8V, where it reaches full brightness.
 

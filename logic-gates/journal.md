@@ -10,3 +10,6 @@ My first goal is to create a simple and gate in [Falstad](https://www.falstad.co
 
 **2026-12-03**
 I'm just going through the basics of what a resistor is - I watched a video on capacitors and inductors, but I think it's AI slop so I'll just move on. Tomorrow, I'll start watching [Ben Eater's video on making logic gates from transistors](https://www.youtube.com/watch?v=sTu3LwpF6XI), and try to follow along on Falstad.
+
+**2026-12-06**
+I made my first circuit work!! [[basic-transistor-test.txt]] (this might change, so if you want to see what it looked like when I made it, check out the commit made on this day) I understand what's happening, I just need to get to grips with using the formulas given to perform calculations. I wanna write them down in my notes and get some familiarity in using them to get specific info I need from the circuit. From there, I just need to observe. I've gone on a crazy tangent here from memory management, but it's been great fun getting down to the fundamentals. There's even more under the hood, even with this stuff, but for now I'm comfortable just getting a basic overview of electronics, just so I can build some components and really properly visualize what's happening inside a computer.

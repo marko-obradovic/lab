@@ -1,1 +1,1 @@
-Watching https://www.youtube.com/watch?v=J4oO7PT_nzQ - 4:10 - need to understand the calulations he mentions, and solidify understanding in the ChatGPT correction under my explanation in how-transistors-work
+Watching https://www.youtube.com/watch?v=J4oO7PT_nzQ - 4:10 - need to understand the calulations he mentions, and solidify understanding in the ChatGPT correction under my explanation in [[how-transistors-work]] - plus I'm working on [[transistors.canvas]]
