@@ -11,14 +11,17 @@
             "id": "b391e489c3ebe53a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "logic-gates/last-thing-done.md",
-                "mode": "source",
-                "source": false
+                "file": "logic-gates/transistors.canvas",
+                "viewState": {
+                  "x": 330.2221245538329,
+                  "y": -2042.892125034327,
+                  "zoom": -1.5027979783899266
+                }
               },
-              "icon": "lucide-file",
-              "title": "last-thing-done"
+              "icon": "lucide-layout-dashboard",
+              "title": "transistors"
             }
           },
           {
@@ -208,8 +211,10 @@
   },
   "active": "b391e489c3ebe53a",
   "lastOpenFiles": [
-    "logic-gates/journal.md",
+    "logic-gates/how-transistors-work.md",
     "logic-gates/transistors.canvas",
+    "logic-gates/last-thing-done.md",
+    "logic-gates/journal.md",
     "logic-gates/images/Pasted image 20261206080945.png",
     "memory-manager/images/Pasted image 20261121075759.png",
     "memory-manager/images/Pasted image 20261121080147.png",
@@ -217,8 +222,6 @@
     "logic-gates/images/Pasted image 20261206080910.png",
     "logic-gates/images/Pasted image 20261206080923.png",
     "logic-gates/images",
-    "logic-gates/how-transistors-work.md",
-    "logic-gates/last-thing-done.md",
     "logic-gates/circuits/basic-transistor-test.txt",
     "logic-gates/circuits/Unconfirmed 965999.crdownload",
     "logic-gates/batteries.md",
