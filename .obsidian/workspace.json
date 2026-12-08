@@ -13,15 +13,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "logic-gates/transistors.canvas",
+                "file": "logic-gates/electronics.canvas",
                 "viewState": {
-                  "x": 330.2221245538329,
-                  "y": -2042.892125034327,
-                  "zoom": -1.5027979783899266
+                  "x": 2416.295582584966,
+                  "y": -1551.5335285126794,
+                  "zoom": -0.6666666401757144
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "transistors"
+              "title": "electronics"
             }
           },
           {
@@ -212,7 +212,7 @@
   "active": "b391e489c3ebe53a",
   "lastOpenFiles": [
     "logic-gates/how-transistors-work.md",
-    "logic-gates/transistors.canvas",
+    "logic-gates/electronics.canvas",
     "logic-gates/last-thing-done.md",
     "logic-gates/journal.md",
     "logic-gates/images/Pasted image 20261206080945.png",
