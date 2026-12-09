@@ -178,18 +178,8 @@
 			"x":-1228,
 			"y":-1841,
 			"width":568,
-			"height":185
-		},
-		{
-			"id":"c7da62cdfffc1942",
-			"type":"text",
-			"text":"Voltage\n",
-			"styleAttributes":{},
-			"x":-1480,
-			"y":-1828,
-			"width":103,
-			"height":60,
-			"color":"6"
+			"height":185,
+			"color":"2"
 		},
 		{
 			"id":"9fb5f524688416ae",
@@ -220,7 +210,8 @@
 			"x":-1228,
 			"y":-1570,
 			"width":540,
-			"height":105
+			"height":105,
+			"color":"2"
 		},
 		{
 			"id":"376b711a51e76d10",
@@ -261,7 +252,8 @@
 			"x":-1228,
 			"y":-3190,
 			"width":556,
-			"height":85
+			"height":85,
+			"color":"2"
 		},
 		{
 			"id":"9c9a0bac76ba5537",
@@ -315,36 +307,58 @@
 			"height":480
 		},
 		{
-			"id":"a0f6fc8f171f9778",
+			"id":"c7da62cdfffc1942",
 			"type":"text",
-			"text":"The way a battery works is that it's charged up before being sold - the (-) terminal is a negatively charged metal that oxidizes, sending electrons out towards the (+) terminal to create current - a positively charged material. That then gets stored in some chemical, and once that fills up and the negatively charged metal has no more electrons, you no longer get a current coming through.\n\nWhen you recharge a battery, you're sending the electrons back from your solution, through your positively charged terminal, to the negative one, which returns the electrons back to the metal to oxidize once again and create a current.",
+			"text":"Voltage\n",
 			"styleAttributes":{},
-			"x":1080,
-			"y":-1600,
-			"width":580,
-			"height":320
-		},
-		{
-			"id":"6833110935b2c63f",
-			"type":"text",
-			"text":"**your overall intuition is spot-on**, especially regarding how electrons flow, why a battery goes flat, and how recharging reverses the process. However, there are a few small tweaks to make the chemistry completely accurate.\n\nWhat you got right\n\n- **Electron flow:** During discharge, electrons really do leave the **negative (–) terminal**, travel through your device (creating the current), and enter the **positive (+) terminal**.\n- **Oxidation:** The negative terminal (the anode) really does **oxidize** (lose electrons) to release them into the circuit.\n- **Why it dies:** The battery goes flat once the reactive chemicals are used up and can no longer undergo that reaction.\n- **Recharging:** Plugging a rechargeable battery in forces electrons to flow **in reverse**—back out of the (+) terminal and into the (–) terminal—reversing the chemical reaction so it can happen again.\n\nThree minor corrections to the details\n\n- **1. Terminals aren't pre-charged like static electricity:** A battery isn't \"filled up\" with static charge at the factory. Instead, it is built using two different chemicals that naturally want to react with each other. The voltage is created by this **chemical potential**, not because one side was pumped full of extra electrons beforehand.\n- **2. The metal doesn't run out of _all_ electrons:** Every atom still has plenty of electrons left when a battery dies. It just runs out of **available chemical reactants**—meaning the metal has completely oxidized (turned into ions or a new compound) and can't easily give up any _more_ electrons.\n- **3. Ions must move inside the battery too:** Electrons aren't just \"stored in a chemical\" on the positive side. As electrons flow through the outside wire to the (+) terminal, **positively charged ions** simultaneously travel through the liquid/gel inside the battery (the **electrolyte**) to meet them. This keeps the electrical charge balanced so the flow doesn't instantly stop.",
-			"styleAttributes":{},
-			"x":1980,
-			"y":-1560,
-			"width":980,
-			"height":595,
-			"color":"#44465f"
-		},
-		{
-			"id":"32069f4995854e53",
-			"type":"text",
-			"text":"UPDATE THE NOTE CONNECTED TO THIS WITH THE CORRECTIONS",
-			"styleAttributes":{},
-			"x":2187,
-			"y":-1760,
-			"width":566,
+			"x":-1480,
+			"y":-1778,
+			"width":103,
 			"height":60,
-			"color":"1"
+			"color":"6"
+		},
+		{
+			"id":"5cfa1e4981e29d87",
+			"type":"text",
+			"text":"> [!todo] Write definition and explore",
+			"styleAttributes":{},
+			"x":560,
+			"y":-3177,
+			"width":313,
+			"height":60
+		},
+		{
+			"id":"2d33a80efb90a699",
+			"type":"text",
+			"text":"Oxidization",
+			"styleAttributes":{},
+			"x":2532,
+			"y":-980,
+			"width":129,
+			"height":60,
+			"color":"6"
+		},
+		{
+			"id":"87d73313553090fe",
+			"type":"text",
+			"text":"> [!todo] Write definition and explore",
+			"styleAttributes":{},
+			"x":2440,
+			"y":-820,
+			"width":313,
+			"height":60
+		},
+		{"id":"edba62582de3dede","type":"file","file":"logic-gates/batteries.md","x":1040,"y":-1800,"width":1200,"height":1156},
+		{
+			"id":"0dfdce5dda0f945e",
+			"type":"text",
+			"text":"Your notes are very close to the exact truth, and your confusion comes down to one main thing: **the metals ARE the chemicals.**\n\nIn a battery, you don't have a \"metal\" _plus_ a separate \"chemical\" doing the reacting on each side. The metal terminals (called **electrodes**) are literally the chemical reactants themselves.\n\nHere is a breakdown to clear up every single question in your notes.\n\n---\n\n1. Filling in your blanks (Chemicals vs. Metals)\n\n- **Chemical 1 (Negative `-` side / Anode):** Usually a reactive metal like **Zinc** or **Lithium**. (In lithium-ion batteries, lithium is held inside layers of graphite).\n- **Chemical 2 (Positive `+` side / Cathode):** A material that strongly attracts electrons, usually a metal oxide like **Manganese Dioxide** or **Cobalt Oxide**.\n- **The third hidden ingredient (The Electrolyte):** A liquid or paste sitting _between_ the two sides. It acts as a bridge for **ions** (charged atoms), while blocking electrons.\n\n**What role does the metal play?**  \nThe metal _is_ the fuel. When we talk about the \"chemicals\" reacting, we are talking about the metal on the `-` side reacting with the metal-oxide on the `+` side. Because metals are conductive, they also act as their own wiring to let electrons flow out into your device. _(Note: Sometimes a separate piece of copper or aluminium foil is attached to the active chemical just to help collect the electrons and route them to the terminal)._\n\n---\n\n2. Where do the electrons get stored on the `+` side?\n\n**They get stored inside the chemical bonds of the `+` material.**\n\nElectrons don't just sit in a loose pile on the positive terminal like water in a bucket. When an electron arrives at the `+` side, it gets absorbed by the atoms there, changing their chemical state (this is called **reduction**).\n\nFor example, in a standard AA battery, the incoming electrons react with Manganese Dioxide to turn it into Manganese Oxide. The electrons are now locked into the new chemical structure.\n\n---\n\n3. Why does the `-` metal eventually stop giving up electrons?\n\nYou asked: _\"Once the metal in the `-` terminal fully oxidises, it can't easily give up any more electrons (but why?)\"_\n\nBecause **every atom only has so many electrons it is willing to lose.**\n\n- Think of a Zinc atom. It has two outer electrons that it holds onto very loosely. It is happy to give those up.\n- Once it loses those two electrons, it becomes a positively charged Zinc ion (\\(Zn^{2+}\\)) and dissolves into the electrolyte paste.\n- The remaining electrons in that atom are held tightly by the nucleus. It would take massive amounts of energy to rip any more away.\n- Once every single piece of solid Zinc metal has turned into dissolved Zinc ions, the \"fuel\" is gone. There are no loose electrons left to push through the wire.\n\n---\n\n4. What happens when you recharge a battery?\n\nWhen you plug a rechargeable battery into the wall, the charger acts like a pump that forces the whole chemical reaction to run in reverse:\n\n1. **Pulling from the `+` side:** The charger forcefully rips those electrons _out_ of the chemical bonds on the `+` side (breaking the new chemical back down into its original state).\n2. **Pumping through the wire:** It pushes those electrons backward through the wire, into the `-` terminal.\n3. **Rebuilding the `-` metal:** On the `-` side, the dissolved metal ions floating in the paste grab those incoming electrons. By getting their electrons back, they turn back into solid metal atoms, plating themselves back onto the `-` terminal.\n\nOnce all the ions have turned back into solid metal on the `-` side, the battery is full and ready to oxidise all over again.\n\n---\n\nSummary Checklist for your Notes\n\n- **Metal vs. Chemical:** They are the same thing. The `-` metal is the fuel; the `+` material is the receiver.\n- **Where electrons are stored:** Locked inside new chemical compounds on the `+` side.\n- **Why it dies:** All the solid metal on the `-` side has turned into ions.\n- **Recharging:** Ripping electrons out of the `+` chemical, pushing them to the `-` side, and turning the ions back into solid metal.\n\nIf you'd like to zoom in on a specific type of battery, let me know:\n\n- **Lithium-ion** (how phones and laptops store ions without dissolving metal)\n- **Alkaline** (standard disposable AA/AAA batteries)\n- **Lead-acid** (car batteries)\n\nI can trace the exact chemical steps for that specific system.",
+			"styleAttributes":{},
+			"x":3520,
+			"y":-2280,
+			"width":1160,
+			"height":1818,
+			"color":"#3c5796"
 		}
 	],
 	"edges":[
@@ -477,15 +491,6 @@
 			"toSide":"left"
 		},
 		{
-			"id":"fa7174044ca0eb67",
-			"styleAttributes":{"pathfindingMethod":"square"},
-			"toFloating":false,
-			"fromNode":"c7da62cdfffc1942",
-			"fromSide":"right",
-			"toNode":"af113c8d906f4951",
-			"toSide":"left"
-		},
-		{
 			"id":"cda7ed3a7a2c2e02",
 			"styleAttributes":{"pathfindingMethod":"square"},
 			"toFloating":false,
@@ -534,16 +539,6 @@
 			"toEnd":"none"
 		},
 		{
-			"id":"619f13a6d486aa0d",
-			"styleAttributes":{"pathfindingMethod":"square","path":"short-dashed"},
-			"toFloating":false,
-			"fromFloating":false,
-			"fromNode":"599b0ec6b7957ce0",
-			"fromSide":"bottom",
-			"toNode":"c7da62cdfffc1942",
-			"toSide":"top"
-		},
-		{
 			"id":"ed40b68a0c0959f9",
 			"styleAttributes":{"pathfindingMethod":"square"},
 			"toFloating":false,
@@ -566,6 +561,7 @@
 			"id":"69d0b7072dc8cd98",
 			"styleAttributes":{"pathfindingMethod":"square"},
 			"toFloating":false,
+			"fromFloating":false,
 			"fromNode":"58764f274fff285d",
 			"fromSide":"right",
 			"toNode":"df91da2a94031a76",
@@ -582,31 +578,69 @@
 			"toSide":"left"
 		},
 		{
-			"id":"5fa1c8bc0bba78cc",
+			"id":"fa7174044ca0eb67",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"c7da62cdfffc1942",
+			"fromSide":"right",
+			"toNode":"af113c8d906f4951",
+			"toSide":"left"
+		},
+		{
+			"id":"619f13a6d486aa0d",
+			"styleAttributes":{"pathfindingMethod":"square","path":"short-dashed"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"599b0ec6b7957ce0",
+			"fromSide":"bottom",
+			"toNode":"c7da62cdfffc1942",
+			"toSide":"top"
+		},
+		{
+			"id":"751ae03338ec727d",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"d762a09412ad3b02",
+			"fromSide":"right",
+			"toNode":"5cfa1e4981e29d87",
+			"toSide":"left"
+		},
+		{
+			"id":"7cb06cb1e6937f6c",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"2d33a80efb90a699",
+			"fromSide":"bottom",
+			"toNode":"87d73313553090fe",
+			"toSide":"top"
+		},
+		{
+			"id":"92b567113d935aa6",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"edba62582de3dede",
+			"fromSide":"right",
+			"toNode":"2d33a80efb90a699",
+			"toSide":"left"
+		},
+		{
+			"id":"311e3afd2ef015e8",
 			"styleAttributes":{"pathfindingMethod":"square"},
 			"toFloating":false,
 			"fromNode":"8945be00f799990a",
 			"fromSide":"right",
-			"toNode":"a0f6fc8f171f9778",
+			"toNode":"edba62582de3dede",
 			"toSide":"left"
 		},
 		{
-			"id":"1d08450db379c9c4",
+			"id":"b26610a84cf86cb5",
 			"styleAttributes":{"pathfindingMethod":"square"},
 			"toFloating":false,
-			"fromNode":"a0f6fc8f171f9778",
+			"fromNode":"edba62582de3dede",
 			"fromSide":"right",
-			"toNode":"6833110935b2c63f",
-			"toSide":"left"
-		},
-		{
-			"id":"1d5034c9ea6980a6",
-			"styleAttributes":{"pathfindingMethod":"square"},
-			"toFloating":false,
-			"fromNode":"6833110935b2c63f",
-			"fromSide":"top",
-			"toNode":"32069f4995854e53",
-			"toSide":"bottom"
+			"toNode":"0dfdce5dda0f945e",
+			"toSide":"left",
+			"label":"GPT SUMMARY"
 		}
 	],
 	"metadata":{
