@@ -10,6 +10,7 @@
           {
             "id": "b391e489c3ebe53a",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -17,12 +18,32 @@
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "journal"
             }
           },
           {
-            "id": "7e85f33757e3732c",
+            "id": "2056f4aade67d333",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "logic-gates/electronics.canvas",
+                "viewState": {
+                  "x": -23.719453230550485,
+                  "y": -1547.1907845792168,
+                  "zoom": -0.3327051298392769
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-layout-dashboard",
+              "title": "electronics"
+            }
+          },
+          {
+            "id": "9158dcd466454bf7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -33,20 +54,6 @@
               },
               "icon": "lucide-file",
               "title": "batteries"
-            }
-          },
-          {
-            "id": "9158dcd466454bf7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "logic-gates/how-transistors-work.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "how-transistors-work"
             }
           }
         ],
@@ -221,15 +228,16 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "7e85f33757e3732c",
+  "active": "2056f4aade67d333",
   "lastOpenFiles": [
-    "logic-gates/last-thing-done.md",
+    "logic-gates/images/Pasted image 20261211175140.png",
+    "logic-gates/batteries.md",
+    "logic-gates/electronics.canvas",
     "logic-gates/how-transistors-work.md",
+    "logic-gates/last-thing-done.md",
     "logic-gates/journal.md",
     "logic-gates/todo.md",
-    "logic-gates/batteries.md",
     "computer-simulation/journal.md",
-    "logic-gates/electronics.canvas",
     "logic-gates/images/Pasted image 20261206080945.png",
     "memory-manager/images/Pasted image 20261121075759.png",
     "memory-manager/images/Pasted image 20261121080147.png",

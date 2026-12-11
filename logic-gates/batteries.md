@@ -19,8 +19,8 @@ On the battery, you'll have a PVC wrapper to insulate and protect the battery fr
 
 On the wrapper, you'll see the rated voltage, the storage capacity, and which end is positive and negative
 
-Negative `-` side is called an Anode
-Positive `+` side is called a Cathode
+Negative `-` side is the Anode
+Positive `+` side is the Cathode
 
 These two terminals are electrically isolated from each other
 # Inside a battery:
@@ -33,10 +33,10 @@ The purpose of this casing is to:
 
 Inside the casing, you have multiple layers of different materials.
 
-These materials are specifically selected as their chemical reactions create certain levels of voltages and current
-> [!todo] Make sure the following is clear:
-> - **Voltage** comes mainly from the **chemistry**—how strongly one side wants to give up electrons and the other wants to take them.
-> - **Current** depends on the **load** (a torch bulb vs a motor), pushed by that voltage: lower resistance means more current.
+These materials are specifically selected as their chemical reactions create certain levels of voltages. So for example:
+- **Voltage:** You want to pick how strongly one side wants to give up electrons, and the other wants to take them. This is literally what voltage is - voltage comes mainly from the chemistry.
+> [!question] Does it come from something else as well? (why mainly, not fully?)
+
 > - **Where materials still affect current:** Not the reaction recipe itself, but the _build_—surface area, layer thickness, and how easily ions and electrons move. Those set the cell's **internal resistance**, which caps how much current it can supply before its voltage sags or it overheats.
 
 - **Negative `-` side / Anode:** Usually a reactive metal like **Zinc** or **Lithium**.
