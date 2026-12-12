@@ -87,17 +87,6 @@
 			"color":"6"
 		},
 		{
-			"id":"dd6be9ed1ff0af55",
-			"type":"text",
-			"text":"",
-			"styleAttributes":{},
-			"x":1000,
-			"y":-380,
-			"width":760,
-			"height":580
-		},
-		{"id":"9ce89d125ce480ec","type":"file","file":"logic-gates/images/Pasted image 20261206080945.png","x":1000,"y":320,"width":400,"height":220},
-		{
 			"id":"22e81c0b99db57be",
 			"type":"text",
 			"text":"> [!todo] Write about what happens inside of them",
@@ -348,7 +337,7 @@
 			"height":60,
 			"color":"6"
 		},
-		{"id":"bfb15d2766aba866","type":"file","file":"logic-gates/images/Pasted image 20261211175140.png","x":-130,"y":-1380,"width":400,"height":228},
+		{"id":"bfb15d2766aba866","type":"file","file":"logic-gates/images/Pasted image 20261211175140.png","x":-130,"y":-1380,"width":399,"height":228},
 		{
 			"id":"9fb5f524688416ae",
 			"type":"text",
@@ -381,6 +370,37 @@
 			"width":568,
 			"height":338,
 			"color":"2"
+		},
+		{
+			"id":"5e4a020769ea8497",
+			"type":"text",
+			"text":"# Magnet analogy for voltage\n\nImagine you're forcing two north poles together on a magnet (the negative sides)\n![[Pasted image 20261212070600.png|412]]\n\n#### 1. While you're forcing them together\n\nYou're doing work against the magnetic force.\nThat energy doesn't disappear. It's stored as **potential energy** in the magnetic configuration.\n\nIn your electrical analogy:\n- Pushing two like-charged objects together requires work.\n- That work increases their electric potential energy.\n- The electric field is associated with the force between them.\n\n1. Energy is stored in the magnetic configuration.\n2. You hold them there. They're not moving, but energy is stored.\n3. You release one, and that stored energy can be converted into kinetic energy as the magnets accelerate apart.\n\n#### 2. You let go\n\n1. The magnets repel each other and accelerate apart.\n2. The stored potential energy is converted into kinetic energy (energy of movement).\n\nThe same general principle applies to electric charges.\n\n#### 3. So where does voltage fit into this?\n\n> [!important] Voltage is NOT the force you feel when holding the magnets together.\n> It's closer to measuring how much potential energy a charge would gain or lose per unit of charge when moving between two positions.\n",
+			"styleAttributes":{},
+			"x":900,
+			"y":-1160,
+			"width":820,
+			"height":1520
+		},
+		{"id":"9ce89d125ce480ec","type":"file","file":"logic-gates/images/Pasted image 20261206080945.png","x":800,"y":360,"width":400,"height":220},
+		{
+			"id":"5cd0475f55ba0026",
+			"type":"text",
+			"text":"Why it's called potential energy:\n- It's energy that has the **potential to do work**, but hasn't necessarily been converted into movement or another form of energy yet.\n- Because of what the system is capable of doing.otential energy",
+			"styleAttributes":{},
+			"x":1840,
+			"y":-813,
+			"width":577,
+			"height":160
+		},
+		{
+			"id":"c911fc3488d69fde",
+			"type":"text",
+			"text":"WHERE I LAST LEFT OFF:\n\n# me:\nok so voltage isn't the actual force you feel in the magnets, that's potential energy. but what im confused is still about the voltage - you say it describes how much of that energy is available per coulomb of charge, but what do you mean how much of it is AVAILABLE? like as in are we saying that potential energy is the THING, like the actual force, and voltage just describes potential energy? like its not the packets of charge, but it just gives us an idea of the actual energy those coulombs provide?\n\n\n# GPT:\nYou're getting very close. But I want to correct one particular thing in your understanding:\n\n**Potential energy isn't the force. Voltage isn't the force either. They're both measurements of different things.**\n\nLet's separate the three concepts.\n\n## **1. There are three different things happening**\n\nImagine a positive charge sitting in an electric field.\n\n**A. Electric force**\n\nThis is the actual push or pull acting on the charge.\n\nIt's what causes the charge to accelerate if it's free to move.\n\n**B. Electric potential energy**\n\nThis is the energy associated with the charge's position in the electric field.\n\nIf the charge moves in the direction of the electric force, its potential energy decreases.\n\n**C. Voltage**\n\nThis describes how much electric potential energy changes per coulomb of charge when moving between two points.\n\nIt's essentially a way of measuring the energy difference relative to the amount of charge.\n\n## **2. Let's put some actual numbers on it**\n\nImagine a battery with a voltage of 9V.\n\nThat means:\n\n9 V=9 J/C9 V=9 J/C\n\nIn other words:\n\nEvery coulomb of positive charge that moves through the full 9V potential difference can transfer 9 joules of energy.\n\nNow imagine moving 2 coulombs through that same potential difference.\n\nE=V×QE=V×Q\n\nE=9×2=18 JE=9×2=18 J\n\n**Same voltage, different amounts of charge**\n\n**1 coulomb**\n\n# **9 J**\n\n**2 coulombs**\n\n# **18 J**\n\n**3 coulombs**\n\n# **27 J**\n\nAll moving through the same 9V potential difference.\n\nNotice what this tells us:\n\n- Voltage doesn't tell us how much charge is present.\n    \n- Voltage doesn't tell us the total energy.\n    \n- Voltage tells us how much energy is transferred per unit of charge.\n    \n\n## **3. So what does AVAILABLE energy actually mean?**\n\nThis is the bit I think has been tripping you up.\n\nWhen I say 9V represents 9 joules per coulomb, I mean that a coulomb of charge moving through that potential difference can transfer 9 joules of energy to something else.\n\nFor example, a lightbulb.\n\nThe electric field does work on the charges, and energy is transferred to the bulb, which converts it into heat and light.\n\nThe energy isn't necessarily sitting inside the electrons like little batteries.\n\nIt's associated with the electrical system and its fields, and is transferred through the circuit.\n\n## **4. Here's the mental model I'd like you to keep**\n\n|Question|Answer|\n|---|---|\n|What pushes electrons?|Electric force, from the electric field.|\n|What is potential energy?|Energy associated with the configuration of charges.|\n|What is voltage?|Difference in electric potential, measured in joules per coulomb.|\n|What is current?|How much charge passes a point per second.|\n|What is electrical power?|How quickly electrical energy is transferred.|\n\n**One final distinction:** Voltage is not a property of the coulombs themselves. It's a property of the difference in electric potential between two locations.\n\nThat's why you can have 9V between two battery terminals even before connecting anything to them. No current needs to flow for that voltage to exist.\n\nI would really encourage you to get comfortable with the distinction between force, energy and voltage before moving on. They're related, but they're fundamentally different physical quantities.",
+			"styleAttributes":{},
+			"x":2180,
+			"y":-240,
+			"width":840,
+			"height":5167
 		}
 	],
 	"edges":[
@@ -465,15 +485,6 @@
 			"fromNode":"53fe7773ca1cf585",
 			"fromSide":"bottom",
 			"toNode":"06392a6c482c0ebc",
-			"toSide":"left"
-		},
-		{
-			"id":"df91c52de0f3ec2e",
-			"styleAttributes":{"pathfindingMethod":"square"},
-			"toFloating":false,
-			"fromNode":"d7087dfed771b565",
-			"fromSide":"right",
-			"toNode":"dd6be9ed1ff0af55",
 			"toSide":"left"
 		},
 		{
@@ -689,6 +700,33 @@
 			"fromNode":"8945be00f799990a",
 			"fromSide":"right",
 			"toNode":"20c708c41ec91d0c",
+			"toSide":"left"
+		},
+		{
+			"id":"f7516f48a826a7ab",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"8945be00f799990a",
+			"fromSide":"right",
+			"toNode":"5e4a020769ea8497",
+			"toSide":"left"
+		},
+		{
+			"id":"28d911a03bb3feb3",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"5e4a020769ea8497",
+			"fromSide":"right",
+			"toNode":"5cd0475f55ba0026",
+			"toSide":"left"
+		},
+		{
+			"id":"8720865bf4a31052",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"5e4a020769ea8497",
+			"fromSide":"right",
+			"toNode":"c911fc3488d69fde",
 			"toSide":"left"
 		}
 	],
