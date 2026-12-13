@@ -32,9 +32,9 @@
               "state": {
                 "file": "logic-gates/electronics.canvas",
                 "viewState": {
-                  "x": 1833.3068749702543,
-                  "y": -2.0753019522803697,
-                  "zoom": -0.6660384499271341
+                  "x": 1300.3941695945707,
+                  "y": 1100.2701455700847,
+                  "zoom": -1.589457134798522e-7
                 }
               },
               "pinned": true,
@@ -71,7 +71,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -242,15 +242,15 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "3d51925035721f8d",
+  "active": "2056f4aade67d333",
   "lastOpenFiles": [
+    "logic-gates/batteries.md",
+    "logic-gates/last-thing-done.md",
     "logic-gates/journal.md",
     "logic-gates/electronics.canvas",
     "logic-gates/images/Pasted image 20261212070600.png",
     "logic-gates/images/Pasted image 20261211175140.png",
-    "logic-gates/batteries.md",
     "logic-gates/how-transistors-work.md",
-    "logic-gates/last-thing-done.md",
     "logic-gates/todo.md",
     "computer-simulation/journal.md",
     "logic-gates/images/Pasted image 20261206080945.png",
