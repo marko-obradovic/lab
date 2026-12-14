@@ -313,7 +313,7 @@
 			"y":-2280,
 			"width":1160,
 			"height":1818,
-			"color":"#3c5796"
+			"color":"5"
 		},
 		{
 			"id":"2d33a80efb90a699",
@@ -372,16 +372,6 @@
 			"color":"2"
 		},
 		{
-			"id":"5e4a020769ea8497",
-			"type":"text",
-			"text":"# Electric force\n\nElectric force is a vector.\n\nA vector is simply a quantity that has:\n- Magnitude (how strong it is).\n- Direction (which way it acts).\n\nFor example, two negatively charged objects repel each other.\n\nEach charge experiences a force directed away from the other.\n\nThe strength and direction of that force depend on the charges and how far they are from each other.\n\n# Electric Potential Energy\n\nImagine you're forcing two north poles together on a magnet (the negative sides)\n![[Pasted image 20261212070600.png|412]]\n\n#### 1. While you're forcing them together\n\nYou're doing work against the magnetic force.\nThat energy doesn't disappear. It's stored as **potential energy** in the magnetic configuration.\n\nIn your electrical analogy:\n- Pushing two like-charged objects together requires work.\n- That work increases their electric potential energy.\n- The electric field is associated with the force between them.\n\n1. Energy is stored in the magnetic configuration.\n2. You hold them there. They're not moving, but energy is stored.\n3. You release one, and that stored energy can be converted into kinetic energy as the magnets accelerate apart.\n\n#### 2. You let go\n\n1. The magnets repel each other and accelerate apart.\n2. The potential energy hasn't disappeared. It's been converted into kinetic energy.\n\nSo as potential energy decreases, kinetic energy increases, and vice versa. \n\nThe same general principle applies to electric charges.\n\n# Where does voltage fit into this?\n\n> [!important] Voltage is NOT the force you feel when holding the magnets together.\n> It's closer to measuring how much potential energy a charge would gain or lose per unit of charge when moving between two positions.\n\nWhen we say two positions, we mean several things - they don't have to be two separate components.\n\nYou could measure the voltage between:\n\n- **Point A:** The negative terminal of the battery.\n- **Point B:** The positive terminal of the battery.\n\nBut you could also measure between:\n- **Point A:** The negative terminal of the battery.\n- **Point B:** The connection on the other side of the lightbulb.\n\n> The voltage between them is the battery's rated voltage (e.g. 1.5V).\n\n**Other examples:**\nEither side of a resistor\n- A = where the wire enters the resistor.\n- B = where the wire leaves the resistor.\n\n> The voltage between these points tells you how much electric potential changes across the resistor.\n\nEither side of a lightbulb\n- A = the wire entering the bulb.\n- B = the wire leaving the bulb.\n\n> The voltage across the bulb is the potential difference between those two points.\n\nTwo arbitrary points along a wire\n- You can even measure voltage between two points on the same wire. For an ideal wire, this difference is zero.\n- A battery doesn't have one single voltage-containing location. It has two terminals, and each terminal has an electric potential. The voltage is the difference between those two potentials.\n\nSo the point is, that each one of these points individually will have their own potential electric energy. The voltage is just the difference between them. \n",
-			"styleAttributes":{},
-			"x":900,
-			"y":-1160,
-			"width":820,
-			"height":2323
-		},
-		{
 			"id":"5cd0475f55ba0026",
 			"type":"text",
 			"text":"Why it's called potential energy:\n- It's energy that has the **potential to do work**, but hasn't necessarily been converted into movement or another form of energy yet.\n- Because of what the system is capable of doing.otential energy",
@@ -412,6 +402,37 @@
 			"width":600,
 			"height":120,
 			"color":"1"
+		},
+		{
+			"id":"5e4a020769ea8497",
+			"type":"text",
+			"text":"# Electric force\n\nElectric force is a vector.\n\nA vector is simply a quantity that has:\n- Magnitude (how strong it is).\n- Direction (which way it acts).\n\nFor example, two negatively charged objects repel each other.\n\nEach charge experiences a force directed away from the other.\n\nThe strength and direction of that force depend on the charges and how far they are from each other.\n\n# Electric Potential Energy\n\nImagine you're forcing two north poles together on a magnet (the negative sides)\n![[Pasted image 20261212070600.png|412]]\n\n#### 1. While you're forcing them together\n\nYou're doing work against the magnetic force.\nThat energy doesn't disappear. It's stored as **potential energy** in the magnetic configuration.\n\nIn your electrical analogy:\n- Pushing two like-charged objects together requires work.\n- That work increases their electric potential energy.\n- The electric field is associated with the force between them.\n\n1. Energy is stored in the magnetic configuration.\n2. You hold them there. They're not moving, but energy is stored.\n3. You release one, and that stored energy can be converted into kinetic energy as the magnets accelerate apart.\n\n#### 2. You let go\n\n1. The magnets repel each other and accelerate apart.\n2. The potential energy hasn't disappeared. It's been converted into kinetic energy.\n\nSo as potential energy decreases, kinetic energy increases, and vice versa. \n\nThe same general principle applies to electric charges.\n\n# Where does voltage fit into this?\n\n> [!important] Voltage is NOT the force you feel when holding the magnets together.\n\nRemember, the voltage is the **difference in electric potential energy per unit charge** between two points.\n\nWhen we say two points, we can mean several things - they don't have to be two separate components.\n\nYou could measure the voltage between:\n\n- **Point A:** The negative terminal of the battery.\n- **Point B:** The positive terminal of the battery.\n\nBut you could also measure between:\n\n- **Point A:** The negative terminal of the battery.\n- **Point B:** The connection on the other side of the lightbulb.\n\n> The voltage between them is the battery's rated voltage (e.g. 1.5V).\n\n**Other examples:**\nEither side of a resistor\n- A = where the wire enters the resistor.\n- B = where the wire leaves the resistor.\n\n> The voltage between these points tells you how much electric potential changes across the resistor.\n\nEither side of a lightbulb\n- A = the wire entering the bulb.\n- B = the wire leaving the bulb.\n\n> The voltage across the bulb is the potential difference between those two points.\n\nTwo arbitrary points along a wire\n- You can even measure voltage between two points on the same wire. For an ideal wire, this difference is zero.\n- A battery doesn't have one single voltage-containing location. It has two terminals, and each terminal has an electric potential. The voltage is the difference between those two potentials.\n\nSo the point is, that each one of these points individually will have their own potential electric energy. The voltage is just the difference between them. \n",
+			"styleAttributes":{},
+			"x":1060,
+			"y":-1300,
+			"width":820,
+			"height":2336
+		},
+		{
+			"id":"352cc99fd7317ec3",
+			"type":"text",
+			"text":"Excellent question. The equivalent actually happens inside batteries, capacitors and electronic circuits. Let's use a **capacitor**, because it's probably the clearest real-world example.\n\n## **Real-life example: charging a capacitor**\n\n[Capacitance - CIE A Level Physics Revision Notes](https://images.openai.com/static-rsc-4/P3PC6TJgjHasIzZ88-AQZk36fVlIJFLKGe-g7r9XlAxhEn0etgQjYVBqyK119nX3lxwY32S9B_IRKcuMF0s_I7IF_L5GP0HNvAYp2j2G8VtRivJTZN4913xF7uoLMFYbiwqsgfeP-ZdUR6vg6VLWsYtgLJ1j9Ekw2s5O1dooD2o?purpose=inline)\n\n[savemyexams.com](https://www.savemyexams.com/a-level/physics/cie/25/revision-notes/19-capacitance/19-1-capacitors-and-capacitance/capacitance/?utm_source=chatgpt.com)\n\nA capacitor consists of two conductive plates separated by an insulating material (or simply air).\n\nImagine connecting it to a battery.\n\nHere's what physically happens:\n\n**1. The battery moves electrons.**\n\nThe battery uses chemical reactions to move electrons from one plate to the other.\n\n- One plate loses electrons and becomes positively charged.\n    \n- The other plate gains electrons and becomes negatively charged.\n    \n\n**2. The plates develop an electric field.**\n\nNow you have two oppositely charged plates facing each other.\n\nThe negative plate attracts positive charges, and the positive plate attracts negative charges.\n\nThe separation of charge creates an electric field between the plates.\n\n**3. Energy is stored.**\n\nAs more charge accumulates, the voltage across the plates increases.\n\nThe battery has to do increasingly more work to move additional electrons against the growing electric field.\n\nThat work becomes electric potential energy stored in the capacitor's electric field.\n\n## **So what's the equivalent of pushing two magnets together?**\n\nThink about it this way:\n\n| Magnet analogy                    | Real electrical equivalent                                           |\n| --------------------------------- | -------------------------------------------------------------------- |\n| Two north poles facing each other | Two negatively charged plates facing each other                      |\n| Pushing magnets together          | Moving additional electrons onto an already negatively charged plate |\n| Fighting magnetic repulsion       | Fighting electrical repulsion                                        |\n| Energy stored in the arrangement  | Energy stored in the capacitor's electric field                      |\n\n[Edge Effect of Rectangular Parallel Plate Capacitor Calculator | Online Edge Effect of Rectangular Parallel Plate Capacitor Calculator App/Software Converter – CalcTown](https://images.openai.com/static-rsc-4/ZnI6HRPGwBCWngZo0mb4CeYh8w3LVY9YmtiPKqKcJ2WlnD-C3SMC7OmUry1Mi_dCnnia_evXJTrjsLax_B8kxJ1_-z6LF-ElQYSn_g88Ail1RMQqXFdXkKWCUWuHtIecsqX9ZTX870ok_JoyVzjaZxxgJrQWu3CDBe_A-WJn4Cg?purpose=inline)\n\n[calctown.com](https://www.calctown.com/calculators/edge-parallel?utm_source=chatgpt.com)\n\n## **But here's something important**\n\nA capacitor is not the only example.\n\nThis same principle is happening in many everyday electrical devices:\n\n- **Batteries:** Chemical reactions maintain a separation of charge and provide electrical energy.\n    \n- **Capacitors:** Separated charges store energy in an electric field.\n    \n- **Lightning:** Charge separation within clouds creates an enormous electric field. When conditions allow, electrical energy is transferred through a discharge.\n    \n\nThe key thing I want you to take away is:\n\n**Electric potential energy is not an imaginary concept or simply a mathematical description of a charge. It corresponds to real energy associated with the electric field and the arrangement of charges.**\n\nAnd that's why a capacitor can store energy even when absolutely nothing is moving through its circuit.",
+			"styleAttributes":{},
+			"x":2860,
+			"y":900,
+			"width":1220,
+			"height":1639,
+			"color":"5"
+		},
+		{
+			"id":"0c1984a8c4f3ea0f",
+			"type":"text",
+			"text":"ok i get the analogy, but what actually happens in real life? what is the equivalent of putting two negative side magnets together?",
+			"styleAttributes":{},
+			"x":3200,
+			"y":700,
+			"width":540,
+			"height":100
 		}
 	],
 	"edges":[
@@ -738,6 +759,15 @@
 			"fromNode":"5e4a020769ea8497",
 			"fromSide":"bottom",
 			"toNode":"d8f9cdbefe561a4f",
+			"toSide":"top"
+		},
+		{
+			"id":"9393531cb656806a",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromNode":"0c1984a8c4f3ea0f",
+			"fromSide":"bottom",
+			"toNode":"352cc99fd7317ec3",
 			"toSide":"top"
 		}
 	],
