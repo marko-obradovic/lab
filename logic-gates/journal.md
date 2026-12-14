@@ -16,3 +16,6 @@ I made my first circuit work!! [[basic-transistor-test.txt]] (this might change,
 
 **2026-12-09**
 Going down a bit of a rabbit hole with electronics - just trying to understand how batteries work (in detail just for my own curiosity) - I already understand how voltage and current work and are related, need to check out resistance and charge, and understand the calculations we perform between them to find useful things, then I'm going to continue making notes on the transistor, and finally try to build all the logic gates.
+
+**2026-12-14**
+I am really struggling with what voltage is, and how electricity travels around a circuit. I don't know the best way to figure it out, I just keep asking questions to GPT and it feels like I'm just not getting it. So far my understanding of all of this is EXTREMELY cloudy, but I need to keep at it because it'll click at some point. I'm watching videos, and asking a lot of questions, but I think I just need a unified, consistent and correct understanding of what actually happens inside a circuit.
