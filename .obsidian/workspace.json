@@ -258,13 +258,15 @@
   },
   "active": "16f8bf9106a14451",
   "lastOpenFiles": [
-    "logic-gates/electronics.canvas",
+    "logic-gates/how-transistors-work.md",
+    "logic-gates/electrochemistry.md",
     "logic-gates/batteries.md",
-    "logic-gates/last-thing-done.md",
     "logic-gates/journal.md",
+    "logic-gates/Untitled",
+    "logic-gates/electronics.canvas",
+    "logic-gates/last-thing-done.md",
     "logic-gates/images/Pasted image 20261212070600.png",
     "logic-gates/images/Pasted image 20261211175140.png",
-    "logic-gates/how-transistors-work.md",
     "logic-gates/todo.md",
     "computer-simulation/journal.md",
     "logic-gates/images/Pasted image 20261206080945.png",
@@ -297,7 +299,6 @@
     "memory-manager/page-content.md",
     "memory-manager/issues-with-directly-accessing-memory.md",
     "journal/memory-allocator/issues-with-directly-accessing-memory.md~",
-    "Pasted image 20261121080109.png",
-    "memory-manager/images"
+    "Pasted image 20261121080109.png"
   ]
 }

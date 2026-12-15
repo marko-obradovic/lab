@@ -19,3 +19,6 @@ Going down a bit of a rabbit hole with electronics - just trying to understand h
 
 **2026-12-14**
 I am really struggling with what voltage is, and how electricity travels around a circuit. I don't know the best way to figure it out, I just keep asking questions to GPT and it feels like I'm just not getting it. So far my understanding of all of this is EXTREMELY cloudy, but I need to keep at it because it'll click at some point. I'm watching videos, and asking a lot of questions, but I think I just need a unified, consistent and correct understanding of what actually happens inside a circuit.
+
+**2026-12-15**
+Spoke to Misa about how voltage works, and I realize I need to look into the actual chemical process that happens inside a battery with a simpler example. I'm just looking at the Voltaic/Galvanic Cell to get a better grasp on it. Then I should be able to tackle what a battery is actually doing.
