@@ -76,12 +76,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/journal.md",
+                "file": "logic-gates/last-thing-done.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "journal"
+              "title": "last-thing-done"
             }
           }
         ],
@@ -258,11 +258,13 @@
   },
   "active": "16f8bf9106a14451",
   "lastOpenFiles": [
-    "logic-gates/how-transistors-work.md",
-    "logic-gates/electrochemistry.md",
-    "logic-gates/batteries.md",
+    "logic-gates/chemistry/chemistry-notation.md",
+    "logic-gates/chemistry/atoms.md",
+    "logic-gates/chemistry/electrochemistry.md",
+    "logic-gates/chemistry",
     "logic-gates/journal.md",
-    "logic-gates/Untitled",
+    "logic-gates/how-transistors-work.md",
+    "logic-gates/batteries.md",
     "logic-gates/electronics.canvas",
     "logic-gates/last-thing-done.md",
     "logic-gates/images/Pasted image 20261212070600.png",

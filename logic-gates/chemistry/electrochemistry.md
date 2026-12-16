@@ -4,8 +4,8 @@ There's an experiment that can be done that outlines how a battery works.
 
 # Overview
 You have two materials:
-- Zinc (atom)
-- Copper (ion)
+- Zinc (atoms)
+- Copper (ions)
 
 Zinc atoms have 4 shells with this configuration of electrons:
 - 1st shell: 2 electrons
@@ -19,3 +19,12 @@ Atoms are most stable with full shells. They will tend to gain, lose, or share e
 
 - Atoms with few outer electrons tend to lose them
 - Atoms close to filling their outer shell tend to gain them.
+
+So Zinc is more likely to lose electrons to become stable when connected to a material that wants to receive electrons to become stable.
+
+That's where copper comes in. Each copper ion needs exactly two electrons to reach stability.
+
+- When a Zinc atom loses two electrons, it becomes an ion
+- When a Copper ion gains two electrons, it becomes an atom
+
+> [!todo] Write about the difference between atoms, cations, and anions
