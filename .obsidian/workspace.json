@@ -76,12 +76,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/last-thing-done.md",
+                "file": "logic-gates/chemistry/electrons.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "last-thing-done"
+              "title": "electrons"
             }
           }
         ],
@@ -258,15 +258,17 @@
   },
   "active": "16f8bf9106a14451",
   "lastOpenFiles": [
-    "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/chemistry/atoms.md",
+    "logic-gates/chemistry/electrons.md",
+    "de-broiglie-equation-explained.md",
+    "logic-gates/chemistry/chemistry-notation.md",
+    "logic-gates/last-thing-done.md",
     "logic-gates/chemistry/electrochemistry.md",
     "logic-gates/chemistry",
     "logic-gates/journal.md",
     "logic-gates/how-transistors-work.md",
     "logic-gates/batteries.md",
     "logic-gates/electronics.canvas",
-    "logic-gates/last-thing-done.md",
     "logic-gates/images/Pasted image 20261212070600.png",
     "logic-gates/images/Pasted image 20261211175140.png",
     "logic-gates/todo.md",

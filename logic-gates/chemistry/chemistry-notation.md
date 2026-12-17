@@ -1,0 +1,1 @@
+Reference: [Chemistry Element Notation Explained: Symbolic Vs Isotope Notation](https://www.youtube.com/watch?v=Cpo78nV0Ovs)
