@@ -1,0 +1,53 @@
+
+.isotope-container {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.isotope-subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.isotope-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.isotope-card {
+  background: rgba(59, 130, 246, 0.07);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.isotope-number {
+  font-size: 30px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.isotope-label {
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.isotope-badge {
+  display: inline-block;
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--text-accent);
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.isotope-footer {
+  border-top: 1px solid var(--background-modifier-border);
+  margin-top: 18px;
+  padding-top: 14px;
+  color: var(--text-muted);
+  font-size: 12px;
+}

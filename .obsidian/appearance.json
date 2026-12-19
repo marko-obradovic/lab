@@ -4,5 +4,8 @@
   "textFontFamily": "Inter",
   "interfaceFontFamily": "Inter",
   "monospaceFontFamily": "Courier",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "isotopes"
+  ]
 }
