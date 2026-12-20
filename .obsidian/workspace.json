@@ -62,12 +62,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/chemistry/atoms-vs-ions.md",
+                "file": "logic-gates/chemistry/electrochemistry.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "atoms-vs-ions"
+              "title": "electrochemistry"
             }
           }
         ],
@@ -244,8 +244,8 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
-    "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/chemistry/atoms-vs-ions.md",
+    "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/batteries.md",
     "logic-gates/last-thing-done.md",
     "logic-gates/chemistry/carbon-isotopes.html",
