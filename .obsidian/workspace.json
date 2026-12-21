@@ -244,6 +244,8 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/images/Pasted image 20261221054127.png",
+    "logic-gates/chemistry/images/Pasted image 20261221054124.png",
     "logic-gates/chemistry/atoms-vs-ions.md",
     "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/batteries.md",
@@ -289,7 +291,6 @@
     "memory-manager/solution-to-physical-memory-access.md",
     "memory-manager/virtual-memory-overview.md",
     "memory-manager/notes.md",
-    "memory-manager/page-content.md",
-    "Pasted image 20261121080109.png"
+    "memory-manager/page-content.md"
   ]
 }
