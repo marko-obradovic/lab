@@ -62,12 +62,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/chemistry/electrochemistry.md",
+                "file": "logic-gates/chemistry/potential-difference.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "electrochemistry"
+              "title": "potential-difference"
             }
           }
         ],
@@ -244,6 +247,11 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/images/Pasted image 20261224122232.png",
+    "logic-gates/chemistry/images/Pasted image 20261224122028.png",
+    "logic-gates/chemistry/images/Pasted image 20261224111401.png",
+    "logic-gates/chemistry/electrochemistry.md",
+    "logic-gates/chemistry/potential-difference.md",
     "logic-gates/chemistry/images/Pasted image 20261221054127.png",
     "logic-gates/chemistry/images/Pasted image 20261221054124.png",
     "logic-gates/chemistry/atoms-vs-ions.md",
@@ -256,7 +264,6 @@
     "logic-gates/chemistry/images",
     "logic-gates/chemistry/electrons.md",
     "de-broiglie-equation-explained.md",
-    "logic-gates/chemistry/electrochemistry.md",
     "logic-gates/chemistry",
     "logic-gates/journal.md",
     "logic-gates/how-transistors-work.md",
@@ -268,9 +275,6 @@
     "logic-gates/images/Pasted image 20261206080945.png",
     "memory-manager/images/Pasted image 20261121075759.png",
     "memory-manager/images/Pasted image 20261121080147.png",
-    "memory-manager/images/Pasted image 20261122123131.png",
-    "logic-gates/images/Pasted image 20261206080910.png",
-    "logic-gates/images/Pasted image 20261206080923.png",
     "logic-gates/images",
     "logic-gates/circuits/basic-transistor-test.txt",
     "logic-gates/circuits/Unconfirmed 965999.crdownload",
@@ -290,7 +294,6 @@
     "memory-manager/building-the-allocator.md",
     "memory-manager/solution-to-physical-memory-access.md",
     "memory-manager/virtual-memory-overview.md",
-    "memory-manager/notes.md",
-    "memory-manager/page-content.md"
+    "memory-manager/notes.md"
   ]
 }
