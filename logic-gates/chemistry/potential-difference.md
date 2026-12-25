@@ -56,8 +56,6 @@ continue this...
 $V = \frac{E}{Q}$
 $E = V \times I \times t$
 
-
-
 ![[Pasted image 20261224111401.png]]
 $\text{potential difference}=\frac{e_2}{q_2}-\frac{e_1}{q_1}$
 
@@ -72,8 +70,10 @@ $q$ = charge
 
 
 
-# potential difference in a battery
-This is the electrochemical potential of a cell.
+# What does it mean for a battery to have voltage?
+When we say a battery has voltage, we mean two things:
+1. There is a voltage, or electrochemical potential in the negative terminal (-4V let's say) and there is voltage, or eletrochemical potential in the positive terminal (+4V)
+2. The difference between two individual voltages. This is called electrochemical potential difference.
 
 When an element's outer shell has 1 electron in it, AND it's extremely far away from the nucleus, it has high electrochemical potential.
 	This means that it's weakly attracted to the nucleus, and wants to leave more, and there's more electrons missing, so the outer shell wants to lose that electron so that it's stable.
@@ -97,3 +97,56 @@ If you then made Element2 have 6 shells, then the electrons are so weak that tha
 > Find where to put this diagram:
 
 ![[Pasted image 20261224122028.png]]
+
+### Table format:
+
+| Half reaction           | Standard potential (V) |
+| ----------------------- | ---------------------- |
+| $F₂ + 2e⁻ ⇌ 2F⁻$        | +2.87                  |
+| $Pb⁴⁺ + 2e⁻ ⇌ Pb²⁺$     | +1.67                  |
+| $Cl₂ + 2e⁻ ⇌ 2Cl⁻$      | +1.36                  |
+| $O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O$ | +1.23                  |
+| $Ag⁺ + 1e⁻ ⇌ Ag$        | +0.80                  |
+| $Fe³⁺ + 1e⁻ ⇌ Fe²⁺$     | +0.77                  |
+| $Cu²⁺ + 2e⁻ ⇌ Cu$       | +0.34                  |
+| $2H⁺ + 2e⁻ ⇌ H₂$        | 0.00                   |
+| $2Pb²⁺ + 2e⁻ ⇌ Pb$      | −0.13                  |
+| $Fe²⁺ + 2e⁻ ⇌ Fe$       | −0.44                  |
+| $Zn²⁺ + 2e⁻ ⇌ Zn$       | −0.76                  |
+| $Al³⁺ + 3e⁻ ⇌ Al$       | −1.66                  |
+| $Mg²⁺ + 2e⁻ ⇌ Mg$       | −2.36                  |
+| $Li⁺ + 1e⁻ ⇌ Li$        | −3.05                  |
+
+The table is called the **standard electrode potential series** (or electrochemical series). It tells us how strongly different chemical substances want to **gain or lose electrons**.
+
+The left side of each equation is going up in strength as oxidising agents from the bottom ($F_2$ is strongest, and $Li⁺$ is weakest for example)
+
+The right side of each equation is going down in strength as reducing agents from the top ($Li$ is weakest, and $2F⁻$ is strongest for example)
+
+There are three things we need to understand first:
+
+### 1.  Oxidation and reduction.
+- Oxidation = losing electrons.
+- Reduction = gaining electrons.
+
+Let's use zinc and copper as an example.
+
+Imagine we have zinc atoms and copper ions.
+
+**Zinc:**
+
+$Zn \rightarrow Zn^{2+} + 2e^-$
+
+A zinc atom loses two electrons and becomes a zinc ion.
+This is oxidation.
+
+Copper:
+
+$Cu^{2+} + 2e^- \rightarrow Cu$
+
+A copper ion gains two electrons and becomes a copper atom.
+This is reduction.
+
+1. What electrode potential actually means.
+2. How to read the table.
+

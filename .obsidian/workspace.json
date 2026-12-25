@@ -136,7 +136,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "11961bccc498ae84",
@@ -247,6 +248,7 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/potential-difference.md~",
     "logic-gates/chemistry/images/Pasted image 20261224122232.png",
     "logic-gates/chemistry/images/Pasted image 20261224122028.png",
     "logic-gates/chemistry/images/Pasted image 20261224111401.png",
@@ -274,7 +276,6 @@
     "computer-simulation/journal.md",
     "logic-gates/images/Pasted image 20261206080945.png",
     "memory-manager/images/Pasted image 20261121075759.png",
-    "memory-manager/images/Pasted image 20261121080147.png",
     "logic-gates/images",
     "logic-gates/circuits/basic-transistor-test.txt",
     "logic-gates/circuits/Unconfirmed 965999.crdownload",
