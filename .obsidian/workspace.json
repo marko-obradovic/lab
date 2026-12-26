@@ -62,7 +62,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/chemistry/potential-difference.md",
+                "file": "logic-gates/chemistry/balancing-equations.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -70,7 +70,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "potential-difference"
+              "title": "balancing-equations"
             }
           }
         ],
@@ -248,12 +248,15 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/balancing-equations.md~",
+    "logic-gates/chemistry/potential-difference.md",
+    "balancing-equations.md",
+    "logic-gates/chemistry/balancing-equations.md",
     "logic-gates/chemistry/potential-difference.md~",
     "logic-gates/chemistry/images/Pasted image 20261224122232.png",
     "logic-gates/chemistry/images/Pasted image 20261224122028.png",
     "logic-gates/chemistry/images/Pasted image 20261224111401.png",
     "logic-gates/chemistry/electrochemistry.md",
-    "logic-gates/chemistry/potential-difference.md",
     "logic-gates/chemistry/images/Pasted image 20261221054127.png",
     "logic-gates/chemistry/images/Pasted image 20261221054124.png",
     "logic-gates/chemistry/atoms-vs-ions.md",
@@ -284,7 +287,6 @@
     "journal/logic-gates/circuits/Unconfirmed 671495.crdownload",
     "logic-gates/circuits",
     "memory-manager/journal.md",
-    "logic-gates",
     "memory-manager/resources.md",
     "memory-manager/map.canvas",
     "memory-manager/how-virtual-memory-works.md",
@@ -293,8 +295,6 @@
     "memory-manager/least-and-most-significant-bits.md",
     "memory-manager/content-stack.md",
     "memory-manager/building-the-allocator.md",
-    "memory-manager/solution-to-physical-memory-access.md",
-    "memory-manager/virtual-memory-overview.md",
-    "memory-manager/notes.md"
+    "memory-manager/solution-to-physical-memory-access.md"
   ]
 }

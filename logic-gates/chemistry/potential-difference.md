@@ -86,7 +86,7 @@ When an element's outer shell has 1 electron MISSING, AND it's close to the nucl
 The'res a lot of inbetweens though, let's say you're choosing which will be the anode and cathode between:
 
 Element1 (2 shells, wants to lose 1 electron to become positive) and Element2 (3 shells, wants to lose 2 electrons to become positive)
-> [!question] Question
+> [!question]
 > Actually how do you work out which one has more potential here?
 
 I'm making an assumption here, but let's say you calculate, and realise that Element1 has more potential - so 2 shells are tightly bound to the nucleus, but it has a single electron it would lose to become positive, so because of that, it's enough to give it more potential. Element 2 isn't as tightly bound with 3 shells, but it has to lose 2, so it's slightly harder for it to lose 2 than element1 to lose 1.
@@ -146,6 +146,16 @@ $Cu^{2+} + 2e^- \rightarrow Cu$
 
 A copper ion gains two electrons and becomes a copper atom.
 This is reduction.
+
+Here, we chose zinc and copper because they release or gain the same amount of electrons.
+
+When zinc is oxidised, and two electrons are released, that's the exact amount of electrons that are needed by copper ions to reduce them, and make them stable.
+
+
+> [!question]
+> Why do we need the same amount of electrons?
+
+
 
 1. What electrode potential actually means.
 2. How to read the table.
