@@ -152,9 +152,6 @@ Here, we chose zinc and copper because they release or gain the same amount of e
 When zinc is oxidised, and two electrons are released, that's the exact amount of electrons that are needed by copper ions to reduce them, and make them stable.
 
 
-> [!question]
-> Why do we need the same amount of electrons?
-
 
 
 1. What electrode potential actually means.
