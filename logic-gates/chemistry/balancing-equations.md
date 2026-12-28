@@ -21,6 +21,44 @@ We would need to add coefficients before each substance, to indicate how many of
 
 $$2Na + Cl_2 \to 2NaCl$$
 
-> [!Important]
+> [!important]
+> We NEVER increase the subscript, only the coefficient. This is because the subscript defines the chemical identity of the substance.
+
+> [!note]
 > - **Coefficient =** number of molecules (or formula units).
 > - **Subscript =** number of atoms of that particular element in each molecule (or formula unit).
+
+> [!example] Another Example
+> Hydrogen and oxygen naturally exist as diatomic molecules (exactly two atoms), rather than as individual atoms.
+>
+> So we start with:
+> - $H_2$: 2 hydrogen atoms.
+> - $O_2$: 2 oxygen atoms.
+>
+Water requires:
+> 
+> - $H_2O$: 2 hydrogen atoms for every 1 oxygen atom.
+>
+> $$H_2 + O_2 \to H_2O$$
+> Right now we have two $H$ atoms, and 2 $O$ atoms - if the result is that 2 $H$ atoms pair with 1 $O$ atom, then if we pair these two $H$ atoms with the two $O$ atoms, we'll successfully get one $H_2O$ molecule, but have an $O$ floating around that we can't do anything with.
+>
+> So we need to make it:
+> $$2H_2 + O_2 \to 2H_2O$$
+> Now that remaining oxygen atom can now combine with another H₂ molecule to produce another H₂O molecule.
+
+We can think about balancing chemical equations in terms of ratios.
+
+Each water molecule requires 2 hydrogen atoms for every 1 oxygen atom, giving us a $2:1$ ratio of $H:O$.
+
+Our original reactants give us a 2:2 ratio, which doesn't match the ratio required to produce water.
+
+$$\underbrace{H_2}_{2} + \underbrace{O_2}_{2} \to \underbrace{H_2O}_{2:1}$$
+
+By increasing the number of reactant molecules, we can get the correct ratio:
+
+$$\underbrace{2H_2}_{\text{4 total hydrogen atoms}} + \underbrace{O_2}_{\text{2 total oxygen atoms}} \to \underbrace{2H_2O}_{\text{4 hydrogen atoms : 2 oxygen atoms}}$$
+
+We now have 4 hydrogen atoms and 2 oxygen atoms on both sides. This means every atom from the reactants has been accounted for in the products.
+
+> [!note] The fundamental principle of balancing chemical equations
+> atoms cannot be created or destroyed in a chemical reaction, so the number of atoms of each element must remain the same on both sides.

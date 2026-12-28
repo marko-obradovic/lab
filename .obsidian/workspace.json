@@ -139,8 +139,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "11961bccc498ae84",
@@ -251,11 +250,16 @@
   },
   "active": "9158dcd466454bf7",
   "lastOpenFiles": [
+    "logic-gates/chemistry/visualize-balancing-equations.html~",
+    "logic-gates/chemistry/visualize-balancing-equations.html",
+    "logic-gates/chemistry/chemistry-notation.md",
+    "logic-gates/electronics.canvas",
+    "logic-gates/chemistry/balancing-equations.md",
     "logic-gates/chemistry/balancing-equations.md~",
+    "logic-gates/chemistry/4913",
     "logic-gates/chemistry/atoms-vs-ions.md",
     "logic-gates/chemistry/atoms-vs-molecules.md",
     "logic-gates/chemistry/atoms-vs-molecules",
-    "logic-gates/chemistry/balancing-equations.md",
     "logic-gates/chemistry/potential-difference.md",
     "logic-gates/chemistry/potential-difference.md~",
     "balancing-equations.md",
@@ -265,7 +269,6 @@
     "logic-gates/chemistry/electrochemistry.md",
     "logic-gates/chemistry/images/Pasted image 20261221054127.png",
     "logic-gates/chemistry/images/Pasted image 20261221054124.png",
-    "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/batteries.md",
     "logic-gates/last-thing-done.md",
     "logic-gates/chemistry/carbon-isotopes.html",
@@ -277,7 +280,6 @@
     "logic-gates/chemistry",
     "logic-gates/journal.md",
     "logic-gates/how-transistors-work.md",
-    "logic-gates/electronics.canvas",
     "logic-gates/images/Pasted image 20261212070600.png",
     "logic-gates/images/Pasted image 20261211175140.png",
     "logic-gates/todo.md",
@@ -286,9 +288,7 @@
     "memory-manager/images/Pasted image 20261121075759.png",
     "logic-gates/images",
     "logic-gates/circuits/basic-transistor-test.txt",
-    "logic-gates/circuits/Unconfirmed 965999.crdownload",
     "README.md",
-    "journal/logic-gates/circuits/circuitjs-20261202-072423.txt",
     "memory-manager/journal.md",
     "memory-manager/resources.md",
     "memory-manager/map.canvas",
