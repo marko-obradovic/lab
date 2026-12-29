@@ -139,7 +139,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "11961bccc498ae84",
@@ -250,12 +251,12 @@
   },
   "active": "9158dcd466454bf7",
   "lastOpenFiles": [
+    "logic-gates/chemistry/balancing-equations.md~",
     "logic-gates/chemistry/visualize-balancing-equations.html~",
     "logic-gates/chemistry/visualize-balancing-equations.html",
     "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/electronics.canvas",
     "logic-gates/chemistry/balancing-equations.md",
-    "logic-gates/chemistry/balancing-equations.md~",
     "logic-gates/chemistry/4913",
     "logic-gates/chemistry/atoms-vs-ions.md",
     "logic-gates/chemistry/atoms-vs-molecules.md",

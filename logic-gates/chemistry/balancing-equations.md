@@ -62,3 +62,9 @@ We now have 4 hydrogen atoms and 2 oxygen atoms on both sides. This means every 
 
 > [!note] The fundamental principle of balancing chemical equations
 > atoms cannot be created or destroyed in a chemical reaction, so the number of atoms of each element must remain the same on both sides.
+
+### Unbalanced equation: two reactants forming two products
+
+> [!example]
+> $$C_3H_8 + O_2 \to CO_2 + H_2O$$
+> 3 carbon atoms per molecule of propane
