@@ -1,0 +1,19 @@
+{
+  "background": "",
+  "border": "",
+  "borderRadius": "",
+  "defaultHeight": "400px",
+  "defaultMaxHeight": "",
+  "defaultMaxWidth": "",
+  "defaultMinHeight": "",
+  "defaultMinWidth": "",
+  "defaultWidth": "100%",
+  "shouldIsolateHtmlFiles": false,
+  "shouldOpenInNewTab": false,
+  "shouldShowOpenInExternalBrowserButton": true,
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "2.10.0"
+    }
+  }
+}

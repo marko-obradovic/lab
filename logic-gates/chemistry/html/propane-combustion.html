@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #101827;
+  color: #e8edf5;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.diagram {
+  max-width: 900px;
+  margin: auto;
+  padding: 28px;
+  border: 1px solid #29364a;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #1b293c, #131e30);
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #8494aa;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+svg { width: 100%; height: auto; overflow: visible; }
+
+.equation {
+  font-size: 27px;
+  font-weight: 650;
+  fill: #f0f4fa;
+  text-anchor: middle;
+}
+
+.arrow { fill: #8b9bb1; }
+
+.atom {
+  stroke: #0d1725;
+  stroke-width: 3;
+}
+
+.C { fill: #343f52; }
+.O { fill: #ed5555; }
+.H { fill: #edf2f8; }
+
+.bond {
+  stroke: #78889d;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.caption {
+  fill: #a8b7ca;
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.count {
+  fill: #71839a;
+  font-size: 12px;
+  text-anchor: middle;
+}
+
+.separator {
+  stroke: #34445a;
+  stroke-width: 1;
+  stroke-dasharray: 4 5;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  color: #a8b7ca;
+  font-size: 12px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="diagram">
+
+<h2>Combustion of propane</h2>
+<div class="subtitle">Visual representation of a balanced chemical equation</div>
+
+<svg viewBox="0 0 820 440">
+
+<!-- Equation -->
+<text class="equation" x="85" y="48">C₃H₈</text>
+<text class="equation" x="175" y="48">+</text>
+<text class="equation" x="265" y="48">5O₂</text>
+<text class="equation" x="365" y="48">→</text>
+<text class="equation" x="465" y="48">3CO₂</text>
+<text class="equation" x="565" y="48">+</text>
+<text class="equation" x="680" y="48">4H₂O</text>
+
+<!-- Propane -->
+<g transform="translate(85 155)">
+  <g class="bond">
+    <path d="M0 -20 V20 M0 20 V60"/>
+    <path d="M0 -20 L-34 -20 M0 -20 L34 -20"/>
+    <path d="M0 20 L-34 20 M0 20 L34 20"/>
+    <path d="M0 60 L-34 60 M0 60 L34 60"/>
+    <path d="M0 -55 V-20 M0 60 V95"/>
+  </g>
+  <g class="atom">
+    <circle class="C" cx="0" cy="-20" r="18"/>
+    <circle class="C" cx="0" cy="20" r="18"/>
+    <circle class="C" cx="0" cy="60" r="18"/>
+    <circle class="H" cx="0" cy="-55" r="12"/>
+    <circle class="H" cx="0" cy="95" r="12"/>
+    <circle class="H" cx="-34" cy="-20" r="12"/>
+    <circle class="H" cx="34" cy="-20" r="12"/>
+    <circle class="H" cx="-34" cy="20" r="12"/>
+    <circle class="H" cx="34" cy="20" r="12"/>
+    <circle class="H" cx="-34" cy="60" r="12"/>
+    <circle class="H" cx="34" cy="60" r="12"/>
+  </g>
+</g>
+
+<!-- Five oxygen molecules -->
+<g class="atom">
+  <g class="bond">
+    <path d="M240 100 H276 M240 155 H276 M240 210 H276 M240 265 H276 M240 320 H276"/>
+  </g>
+  <g class="O">
+    <circle cx="240" cy="100" r="16"/><circle cx="276" cy="100" r="16"/>
+    <circle cx="240" cy="155" r="16"/><circle cx="276" cy="155" r="16"/>
+    <circle cx="240" cy="210" r="16"/><circle cx="276" cy="210" r="16"/>
+    <circle cx="240" cy="265" r="16"/><circle cx="276" cy="265" r="16"/>
+    <circle cx="240" cy="320" r="16"/><circle cx="276" cy="320" r="16"/>
+  </g>
+</g>
+
+<!-- Three carbon dioxide molecules -->
+<g class="atom">
+  <g class="bond">
+    <path d="M426 125 H456 M486 125 H516"/>
+    <path d="M426 210 H456 M486 210 H516"/>
+    <path d="M426 295 H456 M486 295 H516"/>
+  </g>
+  <g>
+    <circle class="O" cx="426" cy="125" r="16"/>
+    <circle class="C" cx="471" cy="125" r="18"/>
+    <circle class="O" cx="516" cy="125" r="16"/>
+    <circle class="O" cx="426" cy="210" r="16"/>
+    <circle class="C" cx="471" cy="210" r="18"/>
+    <circle class="O" cx="516" cy="210" r="16"/>
+    <circle class="O" cx="426" cy="295" r="16"/>
+    <circle class="C" cx="471" cy="295" r="18"/>
+    <circle class="O" cx="516" cy="295" r="16"/>
+  </g>
+</g>
+
+<!-- Four water molecules -->
+<g class="atom">
+  <g class="bond">
+    <path d="M665 120 L644 98 M665 120 L686 98"/>
+    <path d="M665 195 L644 173 M665 195 L686 173"/>
+    <path d="M665 270 L644 248 M665 270 L686 248"/>
+    <path d="M665 345 L644 323 M665 345 L686 323"/>
+  </g>
+  <g>
+    <circle class="O" cx="665" cy="120" r="17"/>
+    <circle class="H" cx="644" cy="98" r="12"/>
+    <circle class="H" cx="686" cy="98" r="12"/>
+    <circle class="O" cx="665" cy="195" r="17"/>
+    <circle class="H" cx="644" cy="173" r="12"/>
+    <circle class="H" cx="686" cy="173" r="12"/>
+    <circle class="O" cx="665" cy="270" r="17"/>
+    <circle class="H" cx="644" cy="248" r="12"/>
+    <circle class="H" cx="686" cy="248" r="12"/>
+    <circle class="O" cx="665" cy="345" r="17"/>
+    <circle class="H" cx="644" cy="323" r="12"/>
+    <circle class="H" cx="686" cy="323" r="12"/>
+  </g>
+</g>
+
+<!-- Labels -->
+<g>
+  <text class="caption" x="85" y="385">PROPANE</text>
+  <text class="count" x="85" y="405">3 C · 8 H</text>
+
+  <text class="caption" x="258" y="385">OXYGEN</text>
+  <text class="count" x="258" y="405">10 O</text>
+
+  <text class="caption" x="471" y="385">CARBON DIOXIDE</text>
+  <text class="count" x="471" y="405">3 C · 6 O</text>
+
+  <text class="caption" x="665" y="385">WATER</text>
+  <text class="count" x="665" y="405">8 H · 4 O</text>
+</g>
+
+</svg>
+
+<div class="legend">
+  <span><i class="dot" style="background:#343f52"></i>Carbon</span>
+  <span><i class="dot" style="background:#ed5555"></i>Oxygen</span>
+  <span><i class="dot" style="background:#edf2f8"></i>Hydrogen</span>
+</div>
+
+</div>
+</body>
+</html>
