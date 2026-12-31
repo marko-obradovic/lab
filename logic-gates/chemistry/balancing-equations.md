@@ -80,10 +80,3 @@ First pick one molecule, balance it, then move onto another.
 > $$C_3H_8 + \underline{5}O_2 \to 3CO_2 + 4H_2O$$
 
 ![[html/propane-combustion.html|100%x-]]
-
-WHAT HAPPENS IF WE GO THIS DIRECTION BEFORE STARTING WITH HYDROGEN?
-> Now we can see that there's 7 > $$C_3H_8 + O_2 \to \underline{3}CO_2 + H_2O$$
-
-> [!question]
-> Is it possible for us to start with a molecule, balance it, then balance another and have it affect the first, so we have to go back and forth? Or does that just not happen? Is there a formula I can follow to balance equations as well, or is it just by eye? What if it's a huge equation - how do I keep track of it, what sort of standardized working out can I apply that'll help me work through ANY equation to balance it?
-> At the end, can you simplify if all of it happens to be divisible by 2 or 3 or whatever? And you only stop if there is a molecule that can't be divided by the same thing the others get divided by? Or can we do ratio magic to simplify them more, like I remember doing some questions in maths where it was like, there are 3 builders, they build 4 houses in 5 minutes, how many houses do 7 builders build in 10 minutes? ANd then you have to kinda balance them out to fit this new narrative, but I'm guessing it's not the same thing because simplifying and adjustig values according to new specs is different.

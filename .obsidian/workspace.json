@@ -48,7 +48,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/chemistry/balancing-equations.md",
+                "file": "logic-gates/chemistry/potential-difference.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -56,7 +56,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "balancing-equations"
+              "title": "potential-difference"
             }
           }
         ],
@@ -122,7 +122,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 359.2115898132324
+    "width": 359.2115898132324,
+    "collapsed": true
   },
   "right": {
     "id": "11961bccc498ae84",
@@ -233,6 +234,9 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/potential-difference.md~",
+    "logic-gates/chemistry/electrochemistry.md",
+    "logic-gates/chemistry/balancing-equations.md",
     "logic-gates/chemistry/html/propane-combustion.html~",
     "logic-gates/chemistry/html/multi-product-balanced-equation.html",
     "logic-gates/chemistry/html/multi-product-balanced-equation.html~",
@@ -240,7 +244,6 @@
     "logic-gates/chemistry/html/propane-combustion.html",
     "logic-gates/chemistry/chemistry-notation.md",
     "logic-gates/chemistry/html/Untitled.md",
-    "logic-gates/chemistry/balancing-equations.md",
     "logic-gates/chemistry/html",
     "logic-gates/chemistry/visualize-balancing-equations.html~",
     "logic-gates/chemistry/visualize-balancing-equations.html",
@@ -250,12 +253,10 @@
     "logic-gates/chemistry/atoms-vs-molecules.md",
     "logic-gates/chemistry/atoms-vs-molecules",
     "logic-gates/chemistry/potential-difference.md",
-    "logic-gates/chemistry/potential-difference.md~",
     "balancing-equations.md",
     "logic-gates/chemistry/images/Pasted image 20261224122232.png",
     "logic-gates/chemistry/images/Pasted image 20261224122028.png",
     "logic-gates/chemistry/images/Pasted image 20261224111401.png",
-    "logic-gates/chemistry/electrochemistry.md",
     "logic-gates/chemistry/images/Pasted image 20261221054127.png",
     "logic-gates/chemistry/images/Pasted image 20261221054124.png",
     "logic-gates/batteries.md",

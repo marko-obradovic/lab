@@ -102,26 +102,58 @@ If you then made Element2 have 6 shells, then the electrons are so weak that tha
 
 | Half reaction           | Standard potential (V) |
 | ----------------------- | ---------------------- |
-| $F₂ + 2e⁻ ⇌ 2F⁻$        | +2.87                  |
-| $Pb⁴⁺ + 2e⁻ ⇌ Pb²⁺$     | +1.67                  |
-| $Cl₂ + 2e⁻ ⇌ 2Cl⁻$      | +1.36                  |
-| $O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O$ | +1.23                  |
-| $Ag⁺ + 1e⁻ ⇌ Ag$        | +0.80                  |
-| $Fe³⁺ + 1e⁻ ⇌ Fe²⁺$     | +0.77                  |
-| $Cu²⁺ + 2e⁻ ⇌ Cu$       | +0.34                  |
-| $2H⁺ + 2e⁻ ⇌ H₂$        | 0.00                   |
-| $2Pb²⁺ + 2e⁻ ⇌ Pb$      | −0.13                  |
-| $Fe²⁺ + 2e⁻ ⇌ Fe$       | −0.44                  |
-| $Zn²⁺ + 2e⁻ ⇌ Zn$       | −0.76                  |
-| $Al³⁺ + 3e⁻ ⇌ Al$       | −1.66                  |
-| $Mg²⁺ + 2e⁻ ⇌ Mg$       | −2.36                  |
-| $Li⁺ + 1e⁻ ⇌ Li$        | −3.05                  |
+| $F₂ + 2e⁻ \rightleftharpoons 2F⁻$        | +2.87                  |
+| $Pb⁴⁺ + 2e⁻ \rightleftharpoons Pb²⁺$     | +1.67                  |
+| $Cl₂ + 2e⁻ \rightleftharpoons 2Cl⁻$      | +1.36                  |
+| $O₂ + 4H⁺ + 4e⁻ \rightleftharpoons 2H₂O$ | +1.23                  |
+| $Ag⁺ + 1e⁻ \rightleftharpoons Ag$        | +0.80                  |
+| $Fe³⁺ + 1e⁻ \rightleftharpoons Fe²⁺$     | +0.77                  |
+| $Cu²⁺ + 2e⁻ \rightleftharpoons Cu$       | +0.34                  |
+| $2H⁺ + 2e⁻ \rightleftharpoons H₂$        | 0.00                   |
+| $2Pb²⁺ + 2e⁻ \rightleftharpoons Pb$      | −0.13                  |
+| $Fe²⁺ + 2e⁻ \rightleftharpoons Fe$       | −0.44                  |
+| $Zn²⁺ + 2e⁻ \rightleftharpoons Zn$       | −0.76                  |
+| $Al³⁺ + 3e⁻ \rightleftharpoons Al$       | −1.66                  |
+| $Mg²⁺ + 2e⁻ \rightleftharpoons Mg$       | −2.36                  |
+| $Li⁺ + 1e⁻ \rightleftharpoons Li$        | −3.05                  |
 
-The table is called the **standard electrode potential series** (or electrochemical series). It tells us how strongly different chemical substances want to **gain or lose electrons**.
+The format of these half reactions:
+$$\text{Reactant} + \text{Electrons} \rightleftharpoons \text{Product}$$
 
-The left side of each equation is going up in strength as oxidising agents from the bottom ($F_2$ is strongest, and $Li⁺$ is weakest for example)
 
-The right side of each equation is going down in strength as reducing agents from the top ($Li$ is weakest, and $2F⁻$ is strongest for example)
+
+
+
+**Example: Chlorine + Iron(II)**
+Reduction half equation: $Cl_2 + 2e^- \rightleftharpoons 2Cl^-$
+Oxidation half equation: $Fe^{2+} \rightleftharpoons Fe^{3+} + e^-$
+Scale the oxidization (is this the same as balancing equations?): $2Fe^{2+} \rightleftharpoons 2Fe^{3+} + 2e^-$
+Overall reaction: $Cl_2 + 2Fe^{2+} \rightleftharpoons 2Cl^- + 2Fe^{3+}$
+
+> [!question] WHere does this fit in everything? Looks like the context for all of this and the sort of thing that you use reduction in. I did have a quesition about the fact that the half reactions are all reduction equations in this table but why? Do I need to know them as well or is it just sandard to use reduction ones and everything is calculated relative to them?
+
+
+The table is called the **standard electrode potential series** (or electrochemical series).
+
+Every half-equation in this table is written as a reduction reaction.
+
+The arrow indicates that the reaction is reversible.
+
+Basically, this table tells us how strongly different chemical substances want to **gain or lose electrons**.
+
+**Oxidising agents (reactants)**
+The reactants become stronger oxidising agents as you move up the table.
+
+An oxidising agent accepts electrons (causing another substance to be oxidised).
+- $F_2$ is the strongest oxidising agent.
+- $Li^+$ is the weakest oxidising agent.
+
+**Reducing agents (products)**
+Also correct. The products become stronger reducing agents as you move down the table.
+
+A reducing agent donates electrons (causing another substance to be reduced).
+- $Li$ is the strongest reducing agent.
+- $F^-$ is the weakest reducing agent.
 
 There are three things we need to understand first:
 
@@ -142,7 +174,7 @@ This is oxidation.
 
 Copper:
 
-$Cu^{2+} + 2e^- \rightarrow Cu$
+$Cu^{2+} + 2e^- \to Cu$
 
 A copper ion gains two electrons and becomes a copper atom.
 This is reduction.
@@ -156,4 +188,3 @@ When zinc is oxidised, and two electrons are released, that's the exact amount o
 
 1. What electrode potential actually means.
 2. How to read the table.
-
