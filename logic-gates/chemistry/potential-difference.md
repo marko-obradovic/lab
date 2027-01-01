@@ -100,8 +100,8 @@ If you then made Element2 have 6 shells, then the electrons are so weak that tha
 
 ### Table format:
 
-| Half reaction           | Standard potential (V) |
-| ----------------------- | ---------------------- |
+| Half reaction                            | Standard potential (V) |
+| ---------------------------------------- | ---------------------- |
 | $F₂ + 2e⁻ \rightleftharpoons 2F⁻$        | +2.87                  |
 | $Pb⁴⁺ + 2e⁻ \rightleftharpoons Pb²⁺$     | +1.67                  |
 | $Cl₂ + 2e⁻ \rightleftharpoons 2Cl⁻$      | +1.36                  |
@@ -120,6 +120,18 @@ If you then made Element2 have 6 shells, then the electrons are so weak that tha
 The format of these half reactions:
 $$\text{Reactant} + \text{Electrons} \rightleftharpoons \text{Product}$$
 
+To understand this, first you need to understand redox reactions.
+
+Let's say you have some rea
+
+
+
+
+
+
+
+These half reactions are reductions, but you can write them as reductions or oxidations
+
 
 
 
@@ -129,8 +141,6 @@ Reduction half equation: $Cl_2 + 2e^- \rightleftharpoons 2Cl^-$
 Oxidation half equation: $Fe^{2+} \rightleftharpoons Fe^{3+} + e^-$
 Scale the oxidization (is this the same as balancing equations?): $2Fe^{2+} \rightleftharpoons 2Fe^{3+} + 2e^-$
 Overall reaction: $Cl_2 + 2Fe^{2+} \rightleftharpoons 2Cl^- + 2Fe^{3+}$
-
-> [!question] WHere does this fit in everything? Looks like the context for all of this and the sort of thing that you use reduction in. I did have a quesition about the fact that the half reactions are all reduction equations in this table but why? Do I need to know them as well or is it just sandard to use reduction ones and everything is calculated relative to them?
 
 
 The table is called the **standard electrode potential series** (or electrochemical series).

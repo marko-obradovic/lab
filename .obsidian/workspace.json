@@ -48,7 +48,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logic-gates/chemistry/potential-difference.md",
+                "file": "logic-gates/chemistry/redox-reactions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -56,7 +56,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "potential-difference"
+              "title": "redox-reactions"
             }
           }
         ],
@@ -234,6 +234,9 @@
   },
   "active": "3d51925035721f8d",
   "lastOpenFiles": [
+    "logic-gates/chemistry/redox-reactions.md~",
+    "logic-gates/chemistry/potential-difference.md",
+    "logic-gates/chemistry/redox-reactions.md",
     "logic-gates/chemistry/potential-difference.md~",
     "logic-gates/chemistry/electrochemistry.md",
     "logic-gates/chemistry/balancing-equations.md",
@@ -251,8 +254,6 @@
     "logic-gates/chemistry/4913",
     "logic-gates/chemistry/atoms-vs-ions.md",
     "logic-gates/chemistry/atoms-vs-molecules.md",
-    "logic-gates/chemistry/atoms-vs-molecules",
-    "logic-gates/chemistry/potential-difference.md",
     "balancing-equations.md",
     "logic-gates/chemistry/images/Pasted image 20261224122232.png",
     "logic-gates/chemistry/images/Pasted image 20261224122028.png",
@@ -280,7 +281,6 @@
     "memory-manager/how-virtual-memory-works.md",
     "Untitled.md",
     "memory-manager/last-thing-done.md",
-    "memory-manager/least-and-most-significant-bits.md",
-    "memory-manager/content-stack.md"
+    "memory-manager/least-and-most-significant-bits.md"
   ]
 }
